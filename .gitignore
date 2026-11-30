@@ -4,3 +4,5 @@ Thumbs.db
 *.swo
 .vscode/
 .idea/
+.codegraph/
+graphify-out/
